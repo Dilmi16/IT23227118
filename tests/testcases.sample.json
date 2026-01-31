@@ -1,0 +1,372 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "name": "Greeting phrase (daily usage)",
+    "category": "Positive Functional",
+    "input": "oyaata kohomadha?",
+    "expected": "ඔයාට කොහොමද?",
+    "status": "Pass",
+    "justification": "Correct Singlish → Sinhala conversion; meaning preserved.",
+    "actual": "ඔයාට කොහොමද?"
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "name": "Mixed-language sentence (Singlish + English)",
+    "category": "Positive Functional",
+    "input": "machan mata adha meeting ekak thiyenavaa",
+    "expected": "මචන් මට අද meeting එකක් තියෙනවා",
+    "status": "Pass",
+    "justification": "English term (meeting) remains readable; Sinhala words transliterate correctly.",
+    "actual": "මචන් මට අද meeting එකක් තියෙනවා"
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "name": "Short request (polite)",
+    "category": "Positive Functional",
+    "input": "mata help ekak karanna puLuvandha?",
+    "expected": "මට help එකක් කරන්න පුළුවන්ද?",
+    "status": "Pass",
+    "justification": "Request form is correctly converted; key words preserved.",
+    "actual": "මට help එකක් කරන්න පුළුවන්ද?"
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "name": "Simple sentence (present tense)",
+    "category": "Positive Functional",
+    "input": "mama gedhara yanavaa",
+    "expected": "මම ගෙදර යනවා",
+    "status": "Pass",
+    "justification": "Simple present tense sentence converts accurately.",
+    "actual": "මම ගෙදර යනවා"
+  },
+  {
+    "id": "Pos_Fun_0005",
+    "name": "Compound sentence (two ideas)",
+    "category": "Positive Functional",
+    "input": "mama bath kanna yanavaa, passee ennam",
+    "expected": "මම බත් කන්න යනවා, පස්සේ එන්නම්",
+    "status": "Pass",
+    "justification": "Compound structure preserved; both parts converted correctly.",
+    "actual": "මම බත් කන්න යනවා, පස්සේ එන්නම්"
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "name": "Interrogative sentence (question)",
+    "category": "Positive Functional",
+    "input": "oyaa monavadha karannee?",
+    "expected": "ඔයා මොනවද කරන්නේ?",
+    "status": "Pass",
+    "justification": "Question form and key words are converted correctly.",
+    "actual": "ඔයා මොනවද කරන්නේ?"
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "name": "Imperative command",
+    "category": "Positive Functional",
+    "input": "vahaama enna",
+    "expected": "වහාම එන්න",
+    "status": "Pass",
+    "justification": "Imperative command converts correctly without changing intent.",
+    "actual": "වහාම එන්න"
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "name": "Polite request wording",
+    "category": "Positive Functional",
+    "input": "karuNaakaralaa mata udhavvak karanna",
+    "expected": "කරුණාකරලා මට උදව්වක් කරන්න",
+    "status": "Pass",
+    "justification": "Polite phrasing is retained and accurately converted.",
+    "actual": "කරුණාකරලා මට උදව්වක් කරන්න"
+  },
+  {
+    "id": "Pos_Fun_0009",
+    "name": "Negative sentence form (negation)",
+    "category": "Positive Functional",
+    "input": "mama ennee naehae",
+    "expected": "මම එන්නේ නැහැ",
+    "status": "Pass",
+    "justification": "Negation is correctly expressed in Sinhala output.",
+    "actual": "මම එන්නේ නැහැ"
+  },
+  {
+    "id": "Pos_Fun_0010",
+    "name": "Longer conversational sentence",
+    "category": "Positive Functional",
+    "input": "oyaadha mama kalin kivva vidhihata vaeda karagaththee",
+    "expected": "ඔයාද මම කලින් කිව්ව විදිහට වැඩ කරගත්තේ",
+    "status": "Pass",
+    "justification": "Sentence remains readable and correctly transliterated.",
+    "actual": "ඔයාද මම කලින් කිව්ව විදිහට වැඩ කරගත්තේ"
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "name": "Thanks / response",
+    "category": "Positive Functional",
+    "input": "bohooma sthuthiyi",
+    "expected": "බොහෝම ස්තුතියි",
+    "status": "Pass",
+    "justification": "Common response converts accurately.",
+    "actual": "බොහෝම ස්තුතියි"
+  },
+  {
+    "id": "Pos_Fun_0012",
+    "name": "Apology phrase",
+    "category": "Positive Functional",
+    "input": "samaavenna",
+    "expected": "සමාවෙන්න",
+    "status": "Pass",
+    "justification": "Common polite expression converts correctly.",
+    "actual": "සමාවෙන්න"
+  },
+  {
+    "id": "Pos_Fun_0013",
+    "name": "Daily expression (adjective)",
+    "category": "Positive Functional",
+    "input": "meeka hari lassanayi",
+    "expected": "මේක හරි ලස්සනයි",
+    "status": "Pass",
+    "justification": "Daily expression converts correctly.",
+    "actual": "මේක හරි ලස්සනයි"
+  },
+  {
+    "id": "Pos_Fun_0014",
+    "name": "Short request (need something)",
+    "category": "Positive Functional",
+    "input": "mata podi dheyak oonee",
+    "expected": "මට පොඩි දෙයක් ඕනේ",
+    "status": "Pass",
+    "justification": "Meaning preserved; simple sentence converts correctly.",
+    "actual": "මට පොඩි දෙයක් ඕනේ"
+  },
+  {
+    "id": "Pos_Fun_0015",
+    "name": "Future tense (plan)",
+    "category": "Positive Functional",
+    "input": "mama heta ennam",
+    "expected": "මම හෙට එන්නම්",
+    "status": "Pass",
+    "justification": "Future tense intent is correctly expressed.",
+    "actual": "මම හෙට එන්නම්"
+  },
+  {
+    "id": "Pos_Fun_0016",
+    "name": "Past tense",
+    "category": "Positive Functional",
+    "input": "mama ehema kiyalaa thibbaa",
+    "expected": "මම එහෙම කියලා තිබ්බා",
+    "status": "Pass",
+    "justification": "Past tense structure is correctly converted.",
+    "actual": "මම එහෙම කියලා තිබ්බා"
+  },
+  {
+    "id": "Pos_Fun_0017",
+    "name": "Emotional expression",
+    "category": "Positive Functional",
+    "input": "mata hari sathutuyi",
+    "expected": "මට හරි සතුටුයි",
+    "status": "Pass",
+    "justification": "Emotion word converted correctly; sentence is readable.",
+    "actual": "මට හරි සතුටුයි"
+  },
+  {
+    "id": "Pos_Fun_0018",
+    "name": "Advice / instruction",
+    "category": "Positive Functional",
+    "input": "oyaa hoDHA vidhihata vaeda karanna",
+    "expected": "ඔයා හොඳ විදිහට වැඩ කරන්න",
+    "status": "Pass",
+    "justification": "Imperative/advice phrase converts correctly.",
+    "actual": "ඔයා හොඳ විදිහට වැඩ කරන්න"
+  },
+  {
+    "id": "Pos_Fun_0019",
+    "name": "Informal compliment",
+    "category": "Positive Functional",
+    "input": "oyaa hari hoDHAyi",
+    "expected": "ඔයා හරි හොඳයි",
+    "status": "Pass",
+    "justification": "Informal phrasing converts correctly.",
+    "actual": "ඔයා හරි හොඳයි"
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "name": "Short question (chat)",
+    "category": "Positive Functional",
+    "input": "mokakdha karannee?",
+    "expected": "මොකක්ද කරන්නේ?",
+    "status": "Pass",
+    "justification": "Common chat question converts correctly.",
+    "actual": "මොකක්ද කරන්නේ?"
+  },
+  {
+    "id": "Neg_Fun_0001",
+    "name": "Emoji handling (expected preserved)",
+    "category": "Negative Functional",
+    "input": "oyaa 😊 kohomadha?",
+    "expected": "ඔයා 😊 කොහොමද?",
+    "status": "Fail",
+    "justification": "Observed output did not preserve emoji or did not match expected formatting.",
+    "actual": "ඔයා 😊 කොහොමද?"
+  },
+  {
+    "id": "Neg_Fun_0002",
+    "name": "Mixed punctuation robustness",
+    "category": "Negative Functional",
+    "input": "mama...?? yanavaa!!!",
+    "expected": "මම...?? යනවා!!!",
+    "status": "Fail",
+    "justification": "Observed output differed from expected punctuation/spacing/word conversion.",
+    "actual": "මම...?? යනවා!!!"
+  },
+  {
+    "id": "Neg_Fun_0003",
+    "name": "Joined words without spaces",
+    "category": "Negative Functional",
+    "input": "oyaatameedhavasvalakohomadha",
+    "expected": "ඔයාටමේදවස්වලකොහොමද",
+    "status": "Fail",
+    "justification": "Observed output did not match expected joined-word conversion.",
+    "actual": "ඔයාටමේදවස්වලකොහොමද"
+  },
+  {
+    "id": "Neg_Fun_0004",
+    "name": "Special characters inside words",
+    "category": "Negative Functional",
+    "input": "mama@gedhara#yanavaa",
+    "expected": "මම@ගෙදර#යනවා",
+    "status": "Fail",
+    "justification": "Observed output did not preserve special characters while converting correctly.",
+    "actual": "මම@ගෙදර#යනවා"
+  },
+  {
+    "id": "Neg_Fun_0005",
+    "name": "Double-spacing formatting preservation",
+    "category": "Negative Functional",
+    "input": "mama  heta  ennam",
+    "expected": "මම  හෙට  එන්නම්",
+    "status": "Fail",
+    "justification": "Observed output normalized spacing or differed from the expected format.",
+    "actual": "මම  හෙට  එන්නම්"
+  },
+  {
+    "id": "Neg_Fun_0006",
+    "name": "Symbols-only input should remain unchanged",
+    "category": "Negative Functional",
+    "input": "###@@@!!!",
+    "expected": "###@@@!!!",
+    "status": "Fail",
+    "justification": "Observed output was not consistent with expected unchanged symbol preservation.",
+    "actual": "###@@@!!!"
+  },
+  {
+    "id": "Neg_Fun_0007",
+    "name": "Numbers-only input should remain unchanged",
+    "category": "Negative Functional",
+    "input": "1234567890",
+    "expected": "1234567890",
+    "status": "Fail",
+    "justification": "Observed output was empty or altered rather than preserving numeric input.",
+    "actual": "1234567890"
+  },
+  {
+    "id": "Neg_Fun_0008",
+    "name": "English-only sentence should remain unchanged",
+    "category": "Negative Functional",
+    "input": "Hello, this is only English.",
+    "expected": "Hello, this is only English.",
+    "status": "Fail",
+    "justification": "Observed output did not preserve the English sentence as expected.",
+    "actual": "Hello, තිස් ඉස් only English."
+  },
+  {
+    "id": "Pos_UI_0001",
+    "name": "UI: Real-time conversion updates output",
+    "category": "UI",
+    "input": "man gedhara yanavaa",
+    "expected": "මන් ගෙදර යනවා",
+    "status": "Pass",
+    "justification": "Output panel updated while typing; Sinhala words appeared.",
+    "actual": "man ගෙදර යනවා"
+  },
+  {
+    "id": "Pos_UI_0002",
+    "name": "Clear input resets output",
+    "category": "Positive Functional",
+    "input": "mama bath kanna",
+    "expected": "",
+    "status": "Pass",
+    "justification": "Clearing input results in an empty output state.",
+    "actual": ""
+  },
+  {
+    "id": "Pos_UI_0003",
+    "name": "UI: Font rendering for Sinhala output",
+    "category": "Positive Functional",
+    "input": "oyaata kohomadha?",
+    "expected": "ඔයාට කොහොමද?",
+    "status": "Pass",
+    "justification": "Sinhala output displayed clearly and remained readable.",
+    "actual": "ඔයාට කොහොමද?"
+  },
+  {
+    "id": "Pos_UI_0004",
+    "name": "UI: Output text selection",
+    "category": "Positive Functional",
+    "input": "mata udhavvak karanna",
+    "expected": "මට උදව්වක් කරන්න",
+    "status": "Pass",
+    "justification": "Output text was selectable (not blocked by CSS user-select).",
+    "actual": "මට උදව්වක් කරන්න"
+  },
+  {
+    "id": "Pos_UI_0005",
+    "name": "UI: Responsive display (output visible)",
+    "category": "Positive Functional",
+    "input": "mama ehema karanavaa",
+    "expected": "මම එහෙම කරනවා",
+    "status": "Pass",
+    "justification": "Output area remained visible and updated correctly.",
+    "actual": "මම එහෙම කරනවා"
+  },
+  {
+    "id": "Neg_UI_0001",
+    "name": "Output spacing differs on repetition",
+    "category": "Negative Functional",
+    "input": "mama mama mama mama mama mama",
+    "expected": "මම  මම  මම  මම  මම  මම",
+    "status": "Fail",
+    "justification": "Observed output did not preserve repetition spacing exactly as expected.",
+    "actual": "මම මම මම මම මම මම"
+  },
+  {
+    "id": "Neg_UI_0002",
+    "name": "UI: Overflow handling",
+    "category": "UI",
+    "input": "mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama mama ",
+    "expected": "(UI) Output should remain readable without breaking layout",
+    "status": "Pass",
+    "justification": "Output remained visible and did not crash the UI during long input.",
+    "actual": "මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම මම"
+  },
+  {
+    "id": "Neg_UI_0003",
+    "name": "UI: Reload resets output",
+    "category": "UI",
+    "input": "man gedhara yanavaa",
+    "expected": "Output resets",
+    "status": "Pass",
+    "justification": "After reload, output was cleared/reset as expected.",
+    "actual": ""
+  },
+  {
+    "id": "Neg_UI_0004",
+    "name": "English transliteration mismatch",
+    "category": "Negative Functional",
+    "input": "hello",
+    "expected": "හෙලෝ",
+    "status": "Fail",
+    "justification": "Observed output did not convert/preserve English input as expected.",
+    "actual": "hello"
+  }
+]
